@@ -1,14 +1,14 @@
-Use Case No:1 
-Title: Create Account to the system 
-Actors: Admin Customer 
-Description: The create account use case allow the admin and customer to create their accounts and become a registered member. 
-Main Success Scenario: 
+# Use Case No:1 
+## Title: Create Account to the system 
+## Actors: Admin Customer 
+## Description: The create account use case allow the admin and customer to create their accounts and become a registered member. 
+## Main Success Scenario: 
 1.	The customer enters the full name, email address, and password. 
 2.	The manager enters the full name, email address, password, and name of the restaurant. 
 3.	The system will ask them to choose a strong password. 
 4.	The system will ask to reenter the password. 
 5.	The account will be created after clicking on the sign-up button. 
-Exception: 
+## Exception: 
 1.1 The main authorized system show an invalid appearance of information 
     1. The system will show the message to re-enter valid data. 
     2. User enters valid data into the system
@@ -19,18 +19,20 @@ Exception:
 1.4 User given Password is not matching.
     1. The system will show the message to reenter the password. 
      2. User set the password again
-Preconditions: None 
-Postconditions: 
+## Preconditions: None 
+## Postconditions: 
 1.	The admin and customers are now registered. 
 2.	The system display all features to which customer and admin are associated as defined in their account. 
-Use Case No:2 
-Title: Login to the system 
-Actor: Admin, Customer 
-Main Success Scenario: 
+
+# Use Case No:2 
+## Title: Login to the system 
+## Actor: Admin, Customer 
+## Main Success Scenario: 
 1.	The system requests that the actor enter his/her name and password. 
 2.	The actors enter his/her name and password. 
 3.	The system validates the entered name and password and logs the actor into the system. 4. Customer & Admin can view the full site now 
-Extensions: 
+
+## Extensions: 
 *a. The remote target server is not responding 
 1.	customer will wait sometime to start again 
 2.	developer will build a secure & higher server platform 
@@ -41,19 +43,19 @@ Extensions:
  3c. Invalid Username & Password 
 1.	Enter the correct username & password 
 
-Precondition: 
+## Precondition: 
 1.	The admin & customer must have an internet connection. 
 2.	Admin must have login id and password. 
 3.	Customer must be registered 
 
- Post Condition: 
+## Post Condition: 
 1. If validation was successful, the actor is now logged into the system. 
 2. If not the system state is unchanged. Due to network work errors, the Customer and admin are unable to log in. 
  
-Use Case No: 3
-Title: Order a Pizza 
-Actor: Customer 
-Main Success Scenario: 
+# Use Case No: 3
+## Title: Order a Pizza 
+## Actor: Customer 
+## Main Success Scenario: 
 1.	To order Pizza the Customer must provide his or her name, contact number, email address, and location. 
 2.	Customer has to choose the Pizza he/she wants to order. 
 3.	The customer must enter the number of pizzas, and types of pizza, choose ingredients and recommend adding the ones, he wishes to order. 
@@ -64,7 +66,7 @@ Main Success Scenario:
 8.	Customer will confirm the order 
 9.	the system will confirm the order 
  
-Extension: 
+## Extension: 
 *a. The server cannot handle an excessive number of requests.     
       1. server needs to use a higher build-in configuration 
 *b. The system show error in User Input. 
@@ -82,34 +84,26 @@ Extension:
 1.	Customer can cancel the order 
 2.	Customer can re-entry all pizza info again 
 3.	Customer send a request to the system to give the original amount
- 7c. Customer does not agree with the displayed amount.  
+7c. Customer does not agree with the displayed amount.  
 1.	System recalculates the cash and displays the amount.  
 2.	System asks the user again if the cash deposited is correct. 
 3.	If the user agrees then the steps in the main scenario continue. In case the user does not agree then the system ejects back the cash. 
  
-Precondition: 
+## Precondition: 
 1.	Users have gadgets and internet connections that can connect to the internet. 
 2.	The user has created an account on the system. 
 3.	User has selected the items to be purchased 
 4.	To order tests from home, the user must be logged into the system. 
  
-Post condition: 
+## Post condition: 
 1.	Successful: The user was able to order successfully. 
 2.	Unsuccessful: Users are unable to order due to a lack of medicine. 
 3.	Exception: Stay on the same page. 
- 
- 
- 	 
 
- 	 
-
-
-
-
-Use Case No: 4
-Title: Make payment  
-Actor: Customer, admin 
-Main Success Scenario: 
+# Use Case No: 4
+## Title: Make payment  
+## Actor: Customer, admin 
+## Main Success Scenario: 
 1.	When the customer will order the system will show a total payment slip. 
 2.	Customer will choose cash on delivery or online payment  
 3.	Customer choose option between bank, credit, cash 
@@ -138,24 +132,24 @@ Main Success Scenario:
 1.	customer must enter the appropriate amount of money to pay
 11a.order tracking id & payment tracking id did not match 
               1. system will provide a proper tracking id which is acceptable 
-Pre Condition:
+## Pre Condition:
 1.	Customer has a bank account/credit card/debit card 
 2.	Customer logged on to his/her account 
 
-Post Condition: 
+## Post Condition: 
 1.	User must order pizza 
 2.	If the user’s card is valid then he/she can pay successfully. 
 3.	If not due to network error, log in error any types of error happened it will show unsuccessful 
  
-Use Case No: 5 
-Title: Process home delivery orders
-Actor: customer 
-Main Success Scenario: 
+# Use Case No: 5 
+## Title: Process home delivery orders
+## Actor: customer 
+## Main Success Scenario: 
 1.	The ordering system will provide tracking id & delivery time for this order.  
 2.	Customer must choose whether he/she wants home or physical delivery.  
 3.	A confirmation email will be sent after schussing the order.  
 4.	After receiving the order, another email will be sent regarding confirmation of the receiving. 
-Exception: 
+## Exception: 
 1a. The tracking id was not matching during the delivery time 
         1. The system will check and re-delivery. 
   2. The system will send the tracking id again through sms, mail etc 
